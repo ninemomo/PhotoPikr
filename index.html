@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Privacy Policy · PhotoPikr</title>
+<meta name="description" content="PhotoPikr finds duplicate, blurry, and screenshot photos right on your device. Your photos never leave it." />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="index, follow" />
+<style>
+  :root {
+    --canvas:      #FAFAF9;
+    --canvas-soft: #F2F2F0;
+    --elevated:    #FFFFFF;
+    --hairline:    #EBEBEB;
+    --primary:     #1A1A1A;
+    --body-strong: #3A3A3E;
+    --body:        #4A4A4E;
+    --mute:        #8A8A8E;
+    --accent:      #2F7DF6;
+    --keep:        #34C759;
+    --on-accent:   #FFFFFF;
+    --maxw: 46rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --canvas:      #1C1C1E;
+      --canvas-soft: #2C2C2E;
+      --elevated:    #3A3A3C;
+      --hairline:    #38383A;
+      --primary:     #FFFFFF;
+      --body-strong: #E6E6EA;
+      --body:        #C9C9CE;
+      --mute:        #98989D;
+      --accent:      #4C92FF;
+      --keep:        #30D158;
+      --on-accent:   #0E1116;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--body);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+                 system-ui, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .rim {
+    height: 2px;
+    background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(47,125,246,0.0) 12%,
+      rgba(52,199,89,0.35) 40%,
+      rgba(47,125,246,0.55) 60%,
+      rgba(47,125,246,0.0) 88%,
+      transparent 100%);
+  }
+
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 3rem;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 2.2rem;
+  }
+  .brand svg { width: 30px; height: 30px; flex: none; }
+  .brand .name {
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--mute);
+    font-weight: 600;
+  }
+
+  h1 {
+    color: var(--primary);
+    font-size: clamp(2.1rem, 6vw, 2.9rem);
+    line-height: 1.08;
+    letter-spacing: -0.022em;
+    font-weight: 700;
+    margin: 0 0 1rem;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2.6rem;
+  }
+  .updated {
+    font-size: 0.86rem;
+    color: var(--mute);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .langs {
+    display: inline-flex;
+    gap: 3px;
+    padding: 3px;
+    border: 1px solid var(--hairline);
+    border-radius: 999px;
+    background: var(--canvas-soft);
+  }
+  .langs button {
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--body);
+    background: transparent;
+    border: 0;
+    padding: 0.34rem 0.8rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease;
+  }
+  .langs button[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--on-accent);
+    font-weight: 600;
+  }
+  .langs button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  section { margin: 2.6rem 0; }
+  .num {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--mute);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+  h2 {
+    color: var(--primary);
+    font-size: 1.32rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+    margin: 0 0 0.85rem;
+  }
+  p { margin: 0.85rem 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  ul.list { margin: 0.85rem 0; padding-left: 0; list-style: none; }
+  ul.list li {
+    position: relative;
+    padding-left: 1.3rem;
+    margin: 0.55rem 0;
+  }
+  ul.list li::before {
+    content: "";
+    position: absolute;
+    left: 0.1rem;
+    top: 0.72em;
+    width: 6px;
+    height: 1px;
+    background: var(--mute);
+  }
+
+  strong { color: var(--body-strong); font-weight: 600; }
+
+  .keystone {
+    border-left: 3px solid var(--accent);
+    padding-left: 1.3rem;
+    margin-left: -0.1rem;
+  }
+
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--hairline);
+    color: var(--mute);
+    font-size: 0.86rem;
+  }
+  footer p { margin: 0.4rem 0; }
+
+  [data-lang] { display: none; }
+  [data-lang].active { display: block; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .langs button { transition: none; }
+  }
+
+  @media (max-width: 30rem) {
+    .wrap { padding-top: 3rem; }
+    body { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="rim"></div>
+<div class="wrap">
+
+  <div class="brand">
+    <svg viewBox="0 0 100 100" aria-hidden="true" fill="none"
+         stroke-linecap="round" stroke-linejoin="round">
+      <rect x="20" y="30" width="52" height="52" rx="12"
+            fill="none" stroke="var(--accent)" stroke-width="5"/>
+      <path d="M28 68 L44 54 L54 63" stroke="var(--accent)" stroke-width="5"/>
+      <circle cx="56" cy="45" r="4.5" fill="var(--accent)"/>
+      <path d="M34 20 H74 a12 12 0 0 1 12 12 V64"
+            stroke="var(--mute)" stroke-width="4.5" opacity="0.55"/>
+      <path d="M63 78 L71 86 L88 66" stroke="var(--keep)" stroke-width="6"/>
+    </svg>
+    <span class="name">PhotoPikr</span>
+  </div>
+
+  <!-- ══════════════════════════ English ══════════════════════════ -->
+  <div data-lang="en" class="active">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <span class="updated">Last updated · July 6, 2026</span>
+      <div class="langs" role="group" aria-label="Language">
+        <button type="button" data-set="en" aria-pressed="true">English</button>
+        <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+        <button type="button" data-set="ja" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+
+    <section>
+      <span class="num">01</span>
+      <h2>Overview</h2>
+      <p>PhotoPikr helps you find and remove duplicate, similar, blurry, and screenshot photos. Everything it does happens on your device, and your photos are never sent to us or anyone else. This page explains what the app keeps and what it doesn't.</p>
+    </section>
+
+    <section>
+      <span class="num">02</span>
+      <h2>Servers</h2>
+      <p>PhotoPikr has no servers, so there's nowhere for us to collect or store your data. The app connects to the internet for one reason only: so Apple can confirm your purchase.</p>
+    </section>
+
+    <section>
+      <span class="num">03</span>
+      <h2>Your photos</h2>
+      <p>To find clutter, PhotoPikr needs permission to see your photos. Here is how that works:</p>
+      <div class="keystone">
+        <ul class="list">
+          <li>Finding duplicates, similar shots, blurry photos, and screenshots all happens on your device. No photo ever leaves it.</li>
+          <li>To make later scans faster, the app remembers a few technical details about photos it has already checked. These stay on your device and are never a copy of the photo itself.</li>
+          <li>Nothing is deleted unless you confirm it. Photos you remove go to your device's <strong>Recently Deleted</strong> album, where you can restore them for 30 days.</li>
+          <li>We never see your photos.</li>
+        </ul>
+      </div>
+      <p>You can turn off photo access at any time in <strong>Settings &gt; Privacy &amp; Security &gt; Photos</strong>. Apple's handling of your photo library is covered by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <span class="num">04</span>
+      <h2>What's stored</h2>
+      <p>The app keeps a few things on your device so it can work:</p>
+      <ul class="list">
+        <li>The photos you chose to keep.</li>
+        <li>The technical details mentioned above.</li>
+        <li>Your settings, such as notifications and sorting.</li>
+        <li>How many photos you've cleaned up today, and whether you own PRO.</li>
+      </ul>
+      <p>Deleting the app removes all of it.</p>
+    </section>
+
+    <section>
+      <span class="num">05</span>
+      <h2>Diagnostics</h2>
+      <p>If your device is set to share analytics with app developers, Apple may send us anonymous crash and performance reports. These come from Apple, contain no photos or personal details, and are used only to fix problems. You can turn this off in <strong>Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements</strong>.</p>
+    </section>
+
+    <section>
+      <span class="num">06</span>
+      <h2>Purchases (PhotoPikr PRO)</h2>
+      <p>With PhotoPikr PRO you get unlimited cleanup, one-tap duplicate cleanup, video compression, and Live Photo conversion. Apple handles the payment through the App Store. We never see your card or Apple ID details; the app only receives confirmation from Apple that you've bought it. You can restore your purchase anytime.</p>
+    </section>
+
+    <section>
+      <span class="num">07</span>
+      <h2>Notifications</h2>
+      <p>PhotoPikr can send a few helpful reminders, for example when your storage is running low. These are created on your device and never contain photos or personal details. They stay off until you turn them on, and you're only asked after your first cleanup. You can change them anytime in Settings.</p>
+    </section>
+
+    <section>
+      <span class="num">08</span>
+      <h2>Children</h2>
+      <p>PhotoPikr isn't aimed at children under 13. It needs no personal information to work, and we don't knowingly collect data from anyone.</p>
+    </section>
+
+    <section>
+      <span class="num">09</span>
+      <h2>Keeping and deleting your data</h2>
+      <p>Everything stays on your device, so you're always in control. You can reset your kept-photo list in Settings, or delete the app to erase everything at once. There's nothing on our side to delete.</p>
+    </section>
+
+    <section>
+      <span class="num">10</span>
+      <h2>Your rights</h2>
+      <p>Depending on where you live, for example under the GDPR or CCPA, you have rights over your personal data, such as access and deletion. Since your data lives only on your device and we hold none of it, you're already in full control: deleting the app removes everything.</p>
+    </section>
+
+    <section>
+      <span class="num">11</span>
+      <h2>Changes to this policy</h2>
+      <p>If anything here changes, we'll update this page and the date at the top.</p>
+    </section>
+
+    <section>
+      <span class="num">12</span>
+      <h2>Contact</h2>
+      <p>Questions about your privacy? Email us at<br>
+      <a href="mailto:ninemomo.public@gmail.com">ninemomo.public@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>PhotoPikr · Photo cleanup</p>
+      <p>© 2026 Ninemomo. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- ══════════════════════════ 한국어 ══════════════════════════ -->
+  <div data-lang="ko">
+    <h1>개인정보 처리방침</h1>
+    <div class="meta">
+      <span class="updated">최종 업데이트 · 2026년 7월 6일</span>
+      <div class="langs" role="group" aria-label="언어">
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+        <button type="button" data-set="ko" aria-pressed="true">한국어</button>
+        <button type="button" data-set="ja" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+
+    <section>
+      <span class="num">01</span>
+      <h2>개요</h2>
+      <p>PhotoPikr은 중복·유사·흐림·스크린샷 사진을 찾아 정리하도록 도와주는 앱입니다. 앱의 모든 작업은 사용자의 기기 안에서 이루어지며, 사진이 저희나 다른 누구에게도 전송되지 않습니다. 이 문서는 앱이 무엇을 저장하고 무엇을 하지 않는지 설명합니다.</p>
+    </section>
+
+    <section>
+      <span class="num">02</span>
+      <h2>서버</h2>
+      <p>PhotoPikr에는 서버가 없어서 저희가 사용자의 데이터를 모으거나 보관할 곳이 없습니다. 앱이 인터넷에 연결되는 경우는 사용자의 구매 내역을 Apple이 확인할 때뿐입니다.</p>
+    </section>
+
+    <section>
+      <span class="num">03</span>
+      <h2>사진</h2>
+      <p>정리할 사진을 찾으려면 앱에 사진 접근 권한이 필요합니다. 그 방식은 다음과 같습니다.</p>
+      <div class="keystone">
+        <ul class="list">
+          <li>중복, 비슷한 사진, 흐릿한 사진, 스크린샷을 찾는 일은 모두 기기 안에서 처리됩니다. 사진은 기기 밖으로 나가지 않습니다.</li>
+          <li>다음 스캔을 빠르게 하려고, 앱은 이미 확인한 사진의 간단한 특징 정보를 기억해 둡니다. 이 정보는 기기 안에만 남으며, 사진 자체의 사본은 아닙니다.</li>
+          <li>사용자가 확인하기 전에는 어떤 사진도 삭제되지 않습니다. 정리한 사진은 기기의 <strong>‘최근 삭제된 항목’</strong>으로 옮겨져 30일 동안 다시 되돌릴 수 있습니다.</li>
+          <li>저희는 사용자의 사진을 볼 수 없습니다.</li>
+        </ul>
+      </div>
+      <p>사진 접근은 <strong>설정 &gt; 개인정보 보호 및 보안 &gt; 사진</strong>에서 언제든 끌 수 있습니다. Apple의 사진 라이브러리 처리는 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 개인정보 처리방침</a>을 따릅니다.</p>
+    </section>
+
+    <section>
+      <span class="num">04</span>
+      <h2>저장되는 정보</h2>
+      <p>앱이 동작하려면 다음 몇 가지를 기기에 저장합니다.</p>
+      <ul class="list">
+        <li>유지하기로 고른 사진</li>
+        <li>위에서 말한 사진 특징 정보</li>
+        <li>알림·정렬 등 설정</li>
+        <li>오늘 정리한 사진 수와 PRO 구매 여부</li>
+      </ul>
+      <p>앱을 삭제하면 이 정보는 모두 사라집니다.</p>
+    </section>
+
+    <section>
+      <span class="num">05</span>
+      <h2>진단 정보</h2>
+      <p>기기가 앱 개발자와 분석 정보를 공유하도록 설정되어 있으면, Apple이 익명의 오류·성능 보고서를 저희에게 전달할 수 있습니다. 이 보고서는 Apple이 제공하며 사진이나 개인정보를 담지 않고, 문제 해결에만 쓰입니다. <strong>설정 &gt; 개인정보 보호 및 보안 &gt; 분석 및 향상</strong>에서 끌 수 있습니다.</p>
+    </section>
+
+    <section>
+      <span class="num">06</span>
+      <h2>구매 (PhotoPikr PRO)</h2>
+      <p>PhotoPikr PRO를 구매하면 무제한 정리, 중복 사진 한 번에 정리, 영상 압축, Live Photo 변환을 사용할 수 있습니다. 결제는 App Store에서 Apple이 처리합니다. 저희는 카드나 Apple ID 정보를 보지 않으며, 앱은 구매했다는 확인만 Apple로부터 받습니다. 구매 내역은 언제든 복원할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <span class="num">07</span>
+      <h2>알림</h2>
+      <p>PhotoPikr은 저장공간이 부족할 때처럼 도움이 될 만한 알림을 몇 가지 보낼 수 있습니다. 이 알림은 기기 안에서 만들어지며 사진이나 개인정보를 담지 않습니다. 알림은 기본적으로 꺼져 있고, 첫 정리를 마친 뒤에야 켤지 물어봅니다. 설정에서 언제든 바꿀 수 있습니다.</p>
+    </section>
+
+    <section>
+      <span class="num">08</span>
+      <h2>아동</h2>
+      <p>PhotoPikr은 만 13세 미만 아동을 위한 앱이 아닙니다. 작동에 어떤 개인정보도 필요하지 않으며, 저희는 누구의 정보도 의도적으로 수집하지 않습니다.</p>
+    </section>
+
+    <section>
+      <span class="num">09</span>
+      <h2>데이터 보관 및 삭제</h2>
+      <p>모든 정보가 기기 안에 있으므로 통제권은 늘 사용자에게 있습니다. 설정에서 유지한 사진 목록을 초기화하거나, 앱을 삭제해 한 번에 모두 지울 수 있습니다. 저희 쪽에는 지울 데이터가 없습니다.</p>
+    </section>
+
+    <section>
+      <span class="num">10</span>
+      <h2>사용자의 권리</h2>
+      <p>거주 지역에 따라(예: GDPR, CCPA) 사용자는 개인정보를 열람하거나 삭제하는 등의 권리를 가질 수 있습니다. 데이터가 사용자의 기기 안에만 있고 저희는 아무것도 보관하지 않으므로, 앱을 삭제하면 모든 정보가 사라집니다.</p>
+    </section>
+
+    <section>
+      <span class="num">11</span>
+      <h2>방침 변경</h2>
+      <p>내용이 바뀌면 이 페이지와 위쪽 날짜를 갱신합니다.</p>
+    </section>
+
+    <section>
+      <span class="num">12</span>
+      <h2>문의</h2>
+      <p>개인정보에 관해 궁금한 점이 있으면 이메일로 연락해 주세요.<br>
+      <a href="mailto:ninemomo.public@gmail.com">ninemomo.public@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>PhotoPikr · 사진 정리</p>
+      <p>© 2026 Ninemomo. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- ══════════════════════════ 日本語 ══════════════════════════ -->
+  <div data-lang="ja">
+    <h1>プライバシーポリシー</h1>
+    <div class="meta">
+      <span class="updated">最終更新 · 2026年7月6日</span>
+      <div class="langs" role="group" aria-label="言語">
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+        <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+        <button type="button" data-set="ja" aria-pressed="true">日本語</button>
+      </div>
+    </div>
+
+    <section>
+      <span class="num">01</span>
+      <h2>概要</h2>
+      <p>PhotoPikrは、重複・類似・ブレ・スクリーンショットの写真を見つけて整理するアプリです。アプリの処理はすべてお使いの端末の中だけで行われ、写真が当方や第三者に送信されることはありません。このページでは、アプリが何を保存し、何をしないかを説明します。</p>
+    </section>
+
+    <section>
+      <span class="num">02</span>
+      <h2>サーバー</h2>
+      <p>PhotoPikrにはサーバーがないため、当方がユーザーのデータを集めたり保管したりする場所がありません。アプリがインターネットに接続するのは、ユーザーの購入内容をAppleが確認するときだけです。</p>
+    </section>
+
+    <section>
+      <span class="num">03</span>
+      <h2>写真について</h2>
+      <p>整理する写真を探すために、アプリには写真へのアクセス許可が必要です。その仕組みは次のとおりです。</p>
+      <div class="keystone">
+        <ul class="list">
+          <li>重複、似た写真、ブレた写真、スクリーンショットを探す処理は、すべて端末の中で行われます。写真が端末の外に出ることはありません。</li>
+          <li>次回のスキャンを速くするため、アプリは確認済みの写真の簡単な特徴を覚えておきます。この情報は端末の中だけに残り、写真そのもののコピーではありません。</li>
+          <li>ユーザーが確認するまで、写真が削除されることはありません。整理した写真は端末の<strong>「最近削除した項目」</strong>に移動し、30日間は元に戻せます。</li>
+          <li>当方がユーザーの写真を見ることはできません。</li>
+        </ul>
+      </div>
+      <p>写真へのアクセスは、<strong>設定 &gt; プライバシーとセキュリティ &gt; 写真</strong>からいつでもオフにできます。Appleによる写真ライブラリの取り扱いについては、<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Appleのプライバシーポリシー</a>をご確認ください。</p>
+    </section>
+
+    <section>
+      <span class="num">04</span>
+      <h2>保存される情報</h2>
+      <p>アプリが動作するために、次のいくつかを端末に保存します。</p>
+      <ul class="list">
+        <li>残すことにした写真</li>
+        <li>上記の写真の特徴</li>
+        <li>通知や並び替えなどの設定</li>
+        <li>今日整理した写真の数と、PROを購入したかどうか</li>
+      </ul>
+      <p>アプリを削除すれば、これらはすべて消えます。</p>
+    </section>
+
+    <section>
+      <span class="num">05</span>
+      <h2>診断情報</h2>
+      <p>端末がアプリ開発者との分析情報の共有をオンにしている場合、Appleが匿名のクラッシュ・パフォーマンスレポートを当方に送ることがあります。これらはAppleから提供されるもので、写真や個人情報は含まず、問題の改善のみに使われます。<strong>設定 &gt; プライバシーとセキュリティ &gt; 解析と改善</strong>からオフにできます。</p>
+    </section>
+
+    <section>
+      <span class="num">06</span>
+      <h2>購入について（PhotoPikr PRO）</h2>
+      <p>PhotoPikr PROを購入すると、無制限の整理、重複写真の一括整理、動画の圧縮、Live Photoの変換が利用できます。支払いはApp StoreでAppleが処理します。当方がカードやApple IDの情報を見ることはなく、アプリはAppleから購入済みという確認を受け取るだけです。購入はいつでも復元できます。</p>
+    </section>
+
+    <section>
+      <span class="num">07</span>
+      <h2>通知</h2>
+      <p>PhotoPikrは、ストレージが少なくなったときなど、役立つ通知をいくつか送ることがあります。これらの通知は端末の中で作られ、写真や個人情報は含みません。通知は初期状態ではオフで、最初の整理を終えてから初めてオンにするか尋ねます。設定でいつでも変更できます。</p>
+    </section>
+
+    <section>
+      <span class="num">08</span>
+      <h2>お子様について</h2>
+      <p>PhotoPikrは13歳未満のお子様向けのアプリではありません。動作に個人情報は一切必要なく、当方が誰の情報も意図的に集めることはありません。</p>
+    </section>
+
+    <section>
+      <span class="num">09</span>
+      <h2>データの保管と削除</h2>
+      <p>すべての情報が端末の中にあるため、管理する権利は常にユーザーにあります。設定で残した写真のリストをリセットしたり、アプリを削除して一度にすべて消したりできます。当方の側に消すべきデータはありません。</p>
+    </section>
+
+    <section>
+      <span class="num">10</span>
+      <h2>ユーザーの権利</h2>
+      <p>お住まいの地域によっては（例：GDPR、CCPA）、個人データの閲覧や削除などの権利が認められる場合があります。データはユーザーの端末の中だけにあり、当方は何も保管していないため、アプリを削除すればすべての情報が消えます。</p>
+    </section>
+
+    <section>
+      <span class="num">11</span>
+      <h2>本ポリシーの変更</h2>
+      <p>内容が変わった場合は、このページと上部の日付を更新します。</p>
+    </section>
+
+    <section>
+      <span class="num">12</span>
+      <h2>お問い合わせ</h2>
+      <p>プライバシーに関するご質問は、メールでご連絡ください。<br>
+      <a href="mailto:ninemomo.public@gmail.com">ninemomo.public@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>PhotoPikr · 写真整理</p>
+      <p>© 2026 Ninemomo. All rights reserved.</p>
+    </footer>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    var panels = document.querySelectorAll("[data-lang]");
+    function setLang(lang) {
+      panels.forEach(function (panel) {
+        panel.classList.toggle("active", panel.getAttribute("data-lang") === lang);
+      });
+      document.documentElement.lang = lang;
+      document.querySelectorAll(".langs button").forEach(function (btn) {
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-set") === lang ? "true" : "false");
+      });
+      try { history.replaceState(null, "", "#" + lang); } catch (e) {}
+    }
+    document.addEventListener("click", function (e) {
+      var btn = e.target.closest(".langs button");
+      if (!btn) return;
+      setLang(btn.getAttribute("data-set"));
+    });
+    var initial = (location.hash || "").replace("#", "");
+    if (initial !== "ko" && initial !== "ja" && initial !== "en") {
+      var nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+      initial = (nav === "ko" || nav === "ja") ? nav : "en";
+    }
+    setLang(initial);
+  })();
+</script>
+</body>
+</html>
